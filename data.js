@@ -32,7 +32,7 @@ export const profile = {
   email: "wasayusa@gmail.com",
   linkedin: { label: "linkedin.com/in/wasay-omair", url: "https://www.linkedin.com/in/wasay-omair" },
   github: { label: "github.com/wasay-bit", url: "https://github.com/wasay-bit" },
-  current: { role: "EIAM Intern", org: "Cloudflare", logo: "cloudflare" },
+  current: { role: "EIAM Intern", org: "Cloudflare", logo: "cloudflare", active: false },
   badgeRole: "EIAM Intern",
   badgeStatus: "Access Granted",
   badgeTags: [
@@ -111,8 +111,8 @@ export const experience = [
     org: "Cloudflare",
     logo: "cloudflare",
     place: "Austin, TX",
-    when: "Sept 2026 – Present",
-    current: true,
+    when: "Sept 2026 – Dec 2026",
+    current: false,
     featured: true,
     summary: "Identity security, access governance, and AI-assisted automation on the Enterprise Identity & Access Management team.",
     points: [

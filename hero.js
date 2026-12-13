@@ -168,12 +168,14 @@ export function hero(photo) {
       boot,
       h("h1", {}, profile.first, " ", h("span", { class: "last" }, profile.last)),
       typer,
-      jump(
-        "experience",
-        { class: "current" },
-        logoChip(profile.current.logo),
-        h("span", {}, "Currently ", profile.current.role, " @ ", h("b", {}, profile.current.org)),
-      ),
+      profile.current.active
+        ? jump(
+            "experience",
+            { class: "current" },
+            logoChip(profile.current.logo),
+            h("span", {}, "Currently ", profile.current.role, " @ ", h("b", {}, profile.current.org)),
+          )
+        : null,
       h("p", { class: "tagline" }, profile.tagline),
       h(
         "div",

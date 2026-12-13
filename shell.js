@@ -41,7 +41,7 @@ export function mountShell(data, projects, actions) {
       desc: "Who is this?",
       run: () => [
         text("t-name", `${profile.first} ${profile.last}`),
-        text("", "Currently ", profile.current.role, " @ ", h("b", { class: "t-org" }, profile.current.org)),
+        profile.current.active ? text("", "Currently ", profile.current.role, " @ ", h("b", { class: "t-org" }, profile.current.org)) : null,
         text("", profile.tagline),
       ],
     },
