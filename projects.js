@@ -45,6 +45,29 @@ export const projects = [
     ],
   },
   {
+    id: "access-troubleshooting-tool",
+    file: "CASE-009",
+    title: "Access Troubleshooting Tool",
+    type: "Professional",
+    status: "Internal Tool",
+    cf: true,
+    cats: ["identity", "automation"],
+    summary:
+      "An internal tool that explains, in plain English, why an employee was blocked from a company app and what to do next.",
+    tags: ["Cloudflare Access", "Zero Trust", "Access Logs"],
+    problem:
+      "When an employee is blocked from an internal app, the reason is buried in raw access logs and policies, and finding it takes manual digging.",
+    solution:
+      "A tool that reads the sign-in logs and the app's policies, then explains each block in plain English with next steps. It only reads data and changes nothing.",
+    contribution:
+      "I'm the project lead. I work with the team on the design, code, and reviews.",
+    concepts: ["Access Log Analysis", "Policy Explanation", "Read-Only Design", "Plain-English Reporting"],
+    points: [
+      "Project lead on an internal tool that explains, in plain English, why an employee was blocked from a company app and what to do next.",
+      "Read-only by design: it reads access logs and policies and changes nothing.",
+    ],
+  },
+  {
     id: "access-troubleshooter",
     file: "CASE-002",
     title: "AI Access Troubleshooter",
