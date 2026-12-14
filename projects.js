@@ -46,7 +46,7 @@ export const projects = [
   },
   {
     id: "access-troubleshooting-tool",
-    file: "CASE-009",
+    file: "CASE-002",
     title: "Access Troubleshooting Tool",
     type: "Professional",
     status: "Internal Tool",
@@ -65,29 +65,6 @@ export const projects = [
     points: [
       "Project lead on an internal tool that explains, in plain English, why an employee was blocked from a company app and what to do next.",
       "Read-only by design: it reads access logs and policies and changes nothing.",
-    ],
-  },
-  {
-    id: "access-troubleshooter",
-    file: "CASE-002",
-    title: "AI Access Troubleshooter",
-    type: "Professional",
-    status: "Prototype",
-    cf: true,
-    cats: ["identity", "automation"],
-    summary:
-      "A read-only AI assistant that turns an access request into a structured diagnosis: the likely missing piece, a root cause with a confidence level, next steps for the admin, and a draft reply to the requester. It is a prototype, and its diagnoses have not yet been checked against live tickets.",
-    tags: ["IAM", "AI Agents", "Input Validation", "Guardrails"],
-    problem:
-      "Access requests are often vague, and a confident-sounding guess can send someone the wrong fix.",
-    solution:
-      "A structured intake, a set of known failure patterns to check against, and guardrails. It never grants or changes access, and it says when it couldn't verify a fact.",
-    contribution:
-      "I defined the requirements and safeguards, directed AI coding agents on the implementation, and tested it on synthetic tickets, including attempts to get it to skip checks.",
-    concepts: ["Structured Intake", "Failure-Pattern Matching", "Confidence Levels", "Read-Only Guardrails", "Hallucination Mitigation"],
-    points: [
-      "Read-only AI assistant that turns access requests into structured diagnoses with confidence levels and next steps.",
-      "Tested on synthetic tickets, including attempts to bypass its checks. Not yet checked against live tickets.",
     ],
   },
   {
