@@ -260,6 +260,9 @@ export const projects = [
   },
 ];
 
+// Keep the cards in case-number order (CASE-001, CASE-002, ...) so "All" lists them that way.
+projects.sort((a, b) => a.file.localeCompare(b.file, undefined, { numeric: true }));
+
 function viz(project) {
   if (project.meter) {
     const { part, total, label } = project.meter;
