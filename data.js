@@ -119,6 +119,7 @@ export const experience = [
       "Executed defensive security initiatives to strengthen overall enterprise security posture and mitigate unauthorized access risks.",
       "Optimized Enterprise Identity & Access Management (EIAM) by auditing user provisioning workflows and enforcing Role-Based Access Control (RBAC) across organizational units.",
       "Enforced the principle of least privilege by analyzing group ownership structures, reviewing access logs, and identifying over-privileged accounts.",
+      "Built an internal tool that explains, in plain English, why an employee was blocked from a company app and what to do next. It replaces digging through raw access logs and policies by hand across several connected accounts.",
     ],
     tags: ["IAM", "SSO", "SAML", "OIDC", "RBAC", "Least Privilege", "Workers", "APIs", "AI Agents", "Automation", "GitLab", "Jira"],
   },
