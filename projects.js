@@ -135,14 +135,16 @@ export const projects = [
     type: "Personal",
     status: "Implemented",
     cats: ["engineering", "personal"],
-    summary: "A browser password generator with configurable length and character sets, cryptographic randomness, and an entropy estimate.",
-    tags: ["Web Crypto", "Entropy", "Browser"],
+    summary: "A browser password generator with configurable length and character sets, cryptographic randomness, and a min-entropy estimate.",
+    tags: ["Web Crypto", "Min-Entropy", "Browser"],
     problem: "Many simple generators use predictable randomness, or pick characters in a slightly biased way.",
     solution:
-      "Characters are chosen with the browser's cryptographic random source using unbiased selection, every selected character type is guaranteed to appear, and the estimated entropy is shown.",
+      "Characters are chosen with the browser's cryptographic random source using unbiased selection, every selected character type is guaranteed to appear, and the displayed min-entropy accounts for the required character mix.",
     contribution: "Built for this portfolio with AI-assisted development, from requirements I defined. Passwords are never logged, sent, or stored.",
-    concepts: ["Cryptographic Randomness", "Rejection Sampling", "Entropy", "Character Sets"],
-    points: ["Browser password generator using Web Crypto with unbiased selection and an entropy estimate."],
+    concepts: ["Cryptographic Randomness", "Rejection Sampling", "Min-Entropy", "Character Sets"],
+    repo: "https://github.com/wasay-bit/password-generator",
+    demo: "https://wasay-bit.github.io/password-generator/",
+    points: ["Browser password generator using Web Crypto with unbiased selection and a min-entropy estimate."],
   },
   {
     id: "phisher-analysis",
@@ -236,6 +238,40 @@ export const projects = [
     repo: "https://github.com/wasay-bit/access-risk-analyzer-v2",
     points: ["Explainable access risk scoring and approval controls, tested against labelled cases and synthetic review history."],
   },
+  {
+    id: "secret-scanner",
+    file: "CASE-009",
+    title: "Secret Scanner",
+    type: "Personal",
+    status: "Implemented · Practice Project",
+    cats: ["engineering", "secops", "personal"],
+    summary: "A Node.js CLI that flags likely secrets in files and Git history without printing matched values.",
+    tags: ["Git History", "Redaction", "Node.js"],
+    problem: "Deleting a committed credential from the current file does not remove it from Git history.",
+    solution: "The scanner checks current files or lines added by commits. Text and JSON findings show the location and type, but replace each matched value with [REDACTED].",
+    contribution: "An AI-written practice project with a demo and regression tests that use synthetic credentials.",
+    concepts: ["Pattern Matching", "Git History", "Redacted Reporting"],
+    more: [{ heading: "Limitations", text: "The scanner can miss unfamiliar secret formats. It does not verify or revoke credentials and is not a replacement for maintained secret-scanning tools." }],
+    repo: "https://github.com/wasay-bit/secret-scanner",
+    points: ["Scans current files and Git history; reports locations without exposing credential values."],
+  },
+  {
+    id: "password-hash-audit-lab",
+    file: "CASE-010",
+    title: "Password Hash Audit Lab",
+    type: "Personal",
+    status: "Implemented · Practice Project",
+    cats: ["engineering", "personal"],
+    summary: "An offline lab that uses 17 fictional accounts to show what salts protect and why they don't make weak passwords strong.",
+    tags: ["Password Storage", "Salting", "Synthetic Data"],
+    problem: "Salting prevents shared lookup tables, but weak passwords can still be guessed if hashes are exposed.",
+    solution: "The lab compares salted and unsalted hashes using a short bundled word list and shows how password reuse affects the results. It reads only the bundled fictional data and has no network access.",
+    contribution: "An AI-written educational project using fictional identities and credentials.",
+    concepts: ["Password Salting", "Password Reuse", "Slow Password Hashing"],
+    more: [{ heading: "Limitations", text: "The lab deliberately uses SHA-256 for a quick demonstration. Real systems should use a dedicated password hashing function such as Argon2id. A miss in this small lab is not proof of password strength." }],
+    repo: "https://github.com/wasay-bit/password-hash-audit-lab",
+    points: ["Compares salted and unsalted password storage on a bundled fictional dataset."],
+  },
 ];
 
 // Keep the cards in case-number order (CASE-001, CASE-002, ...) so "All" lists them that way.
@@ -283,6 +319,7 @@ function caseStudy(project) {
 
 function card(project) {
   const actions = [
+    project.demo ? link(project.demo, { class: "mini" }, "Try Live Demo") : null,
     project.repo ? link(project.repo, { class: "mini" }, icon("code"), "View On GitHub") : null,
   ].filter(Boolean);
   return h(
