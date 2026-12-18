@@ -44,6 +44,8 @@ button:disabled{opacity:.45; cursor:not-allowed}
 .focus-card h3{font-size:16px}
 .focus-card p{margin:6px 0 0; color:var(--muted); font-size:14px; line-height:1.5}
 .stat small{display:block; margin-top:8px; font-family:var(--mono); font-size:11px; color:var(--blue)}
+/* The highlighted source name inside a stat card: keep it small and red, not a big number style. */
+.stat small .hl{display:inline; font-family:inherit; font-size:inherit; line-height:inherit; font-weight:600; background:none; -webkit-background-clip:border-box; background-clip:border-box; color:var(--red); -webkit-text-fill-color:currentColor}
 
 /* experience */
 .job-sum{margin:14px 0 0; color:var(--soft); font-size:15px}
