@@ -34,7 +34,7 @@ export const profile = {
   github: { label: "github.com/wasay-bit", url: "https://github.com/wasay-bit" },
   current: { role: "EIAM Intern", org: "Cloudflare", logo: "cloudflare", active: false },
   badgeRole: "Former EIAM Intern",
-  badgeStatus: "Internship Completed",
+  badgeStatus: "",
   badgeTags: [
     { text: "Cloudflare", tone: "cf" },
     { text: "UT Dallas '27" },

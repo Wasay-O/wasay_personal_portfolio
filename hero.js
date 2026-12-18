@@ -78,7 +78,7 @@ function badge(photo) {
     avatar,
     h("div", { class: "badge-name" }, `${profile.first} ${profile.last}`),
     h("div", { class: "badge-sub" }, profile.badgeRole),
-    h("div", { class: profile.current.active ? "live" : "live done" }, h("i"), profile.badgeStatus),
+    profile.badgeStatus ? h("div", { class: profile.current.active ? "live" : "live done" }, h("i"), profile.badgeStatus) : null,
     h("div", { class: "badge-tags" }, profile.badgeTags.map((tag) => h("span", { class: tag.tone || null }, tag.text))),
   );
   const wrap = h("div", { class: "badge-wrap reveal" }, card);
