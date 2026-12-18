@@ -385,6 +385,7 @@ export function projectsSection(list) {
     });
     filters = h("div", { class: "filters reveal", role: "group", "aria-label": "Filter projects by category" }, buttons);
     body = h("div", { class: "projects-wrap" }, grid, h("div", { style: "text-align:center;margin-top:18px" }, more));
+    apply("all");
   }
   return section("projects", "Featured Projects", filters, body, empty);
 }
