@@ -33,7 +33,7 @@ export const profile = {
   linkedin: { label: "linkedin.com/in/wasay-omair", url: "https://www.linkedin.com/in/wasay-omair" },
   github: { label: "github.com/wasay-bit", url: "https://github.com/wasay-bit" },
   current: { role: "EIAM Intern", org: "Cloudflare", logo: "cloudflare", active: false },
-  badgeRole: "Former EIAM Intern",
+  badgeRole: "Cybersecurity Professional",
   badgeStatus: "",
   badgeTags: [
     { text: "Cloudflare", tone: "cf" },
