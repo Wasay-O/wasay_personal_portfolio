@@ -354,26 +354,37 @@ function card(project) {
 export function projectsSection(list) {
   const cards = list.map(card);
   const empty = h("p", { class: "muted", hidden: true }, "No projects in this category yet.");
+  const grid = h("div", { class: "projects" }, cards);
   let filters = null;
+  let body = grid;
   if (!env.isExport) {
+    const LIMIT = 6;
+    let current = "all";
+    let expanded = false;
     const buttons = categories.map(([id, label]) =>
       h("button", { type: "button", class: "filter", "aria-pressed": id === "all" ? "true" : "false", "data-cat": id }, label),
     );
+    const more = h("button", { type: "button", class: "filter", hidden: true }, "Show More");
     const apply = (id) => {
-      let visible = 0;
+      current = id;
+      const matches = cards.filter((el) => id === "all" || el.dataset.cats.split(" ").includes(id));
+      const shown = expanded ? matches : matches.slice(0, LIMIT);
       cards.forEach((el) => {
-        const show = id === "all" || el.dataset.cats.split(" ").includes(id);
-        el.hidden = !show;
-        if (show) {
-          visible++;
-          el.classList.add("in");
-        }
+        el.hidden = !shown.includes(el);
       });
-      empty.hidden = visible > 0;
+      shown.forEach((el) => el.classList.add("in"));
+      empty.hidden = matches.length > 0;
+      more.hidden = matches.length <= LIMIT;
+      more.textContent = expanded ? "Show Less" : "Show More";
       buttons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.cat === id ? "true" : "false"));
     };
     buttons.forEach((b) => b.addEventListener("click", () => apply(b.dataset.cat)));
+    more.addEventListener("click", () => {
+      expanded = !expanded;
+      apply(current);
+    });
     filters = h("div", { class: "filters reveal", role: "group", "aria-label": "Filter projects by category" }, buttons);
+    body = h("div", { class: "projects-wrap" }, grid, h("div", { style: "text-align:center;margin-top:18px" }, more));
   }
-  return section("projects", "Featured Projects", filters, h("div", { class: "projects" }, cards), empty);
+  return section("projects", "Featured Projects", filters, body, empty);
 }
