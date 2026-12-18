@@ -122,6 +122,7 @@ export const experience = [
       "Built an internal tool that explains, in plain English, why an employee was blocked from a company app and what to do next. It replaces digging through raw access logs and policies by hand across several connected accounts.",
       "Built a read-only AI assistant for escalated \"I can't access\" tickets. It identifies the likely root cause and drafts a fix and a reply, and it matched the direct cause in all 8 scored pilot cases.",
       "Automated onboarding and offboarding of SaaS apps for single sign-on, with a person approving every change before it goes live.",
+      "Designed role-based access for the internal tool: admins see account-wide sign-in data, and everyone else sees only their own, enforced from their verified login.",
     ],
     tags: ["IAM", "SSO", "SAML", "OIDC", "RBAC", "Least Privilege", "Workers", "APIs", "AI Agents", "Automation", "GitLab", "Jira"],
   },
