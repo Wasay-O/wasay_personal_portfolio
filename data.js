@@ -176,12 +176,12 @@ export const skills = [
     items: [
       ["Phishing Analysis", "h"], ["Email Security", "h"], ["Vendor Risk", "h"], ["Security Automation", "h"],
       ["Microsoft Defender", "h"], ["Mimecast", "h"], ["Zscaler", "h"], ["KnowBe4 (PhishER)", "h"], ["UpGuard", "h"],
-      ["MS Intune", "f"], ["Incident Response", "f"], ["Detection Engineering", "l"],
+      ["MS Intune", "f"], ["Incident Response", "h"], ["Detection Engineering", "l"],
     ],
   },
   {
     group: "Cloud & Infrastructure",
-    items: [["Cloudflare Workers", "h"], ["GitHub", "h"], ["GitLab", "h"], ["Jira", "h"], ["Azure", "f"], ["Linux", "f"], ["REST APIs", "f"]],
+    items: [["Cloudflare Workers", "h"], ["GitHub", "h"], ["GitLab", "h"], ["Jira", "h"], ["Azure", "f"], ["Linux", "h"], ["REST APIs", "f"]],
   },
   {
     group: "AI-Assisted Engineering",
@@ -189,11 +189,11 @@ export const skills = [
   },
   {
     group: "Programming & Data",
-    items: [["Python", "f"], ["Java", "f"], ["SQL", "f"], ["MySQL", "f"], ["SQLite", "f"], ["Oracle", "f"], ["Excel", "h"], ["Tableau", "f"], ["Power BI", "f"], ["Alteryx", "f"]],
+    items: [["Python", "h"], ["Java", "h"], ["SQL", "f"], ["MySQL", "f"], ["SQLite", "f"], ["Oracle", "f"], ["Excel", "h"], ["Tableau", "f"], ["Power BI", "f"], ["Alteryx", "f"]],
   },
   {
     group: "Frameworks & Standards",
-    items: [["NIST CSF", "f"], ["ISO 27001", "f"], ["SOC 2", "f"], ["SOX", "f"], ["OSI Model", "f"]],
+    items: [["NIST CSF", "h"], ["ISO 27001", "f"], ["SOC 2", "h"], ["SOX", "f"], ["OSI Model", "f"]],
   },
 ];
 
