@@ -96,15 +96,15 @@ button:disabled{opacity:.45; cursor:not-allowed}
 
 /* Light theme, set by the Light Mode button. Colours are darkened so text stays readable on white. */
 :root.light{
-  --bg:#dcebf7; --panel:#f3f8fd; --panel2:#e4eff9; --line:#b4cbe0;
+  --bg:#cddff0; --panel:#e9f2fa; --panel2:#dbe8f4; --line:#afc6dc;
   --text:#111827; --muted:#4b5563; --soft:#1f2937;
   --accent:#0b7a57; --accent-dim:rgba(11,122,87,.09); --accent-line:rgba(11,122,87,.4);
   --blue:#1d5fbf; --blue-dim:rgba(29,95,191,.08); --blue-line:rgba(29,95,191,.4);
   --amber:#9a5a00; --red:#c2334d;
   --cf:#c4560b; --cf-dim:rgba(196,86,11,.09); --cf-line:rgba(196,86,11,.45);
 }
-:root.light .nav{background:rgba(220,235,247,.92)}
-:root.light .mail{background:#f3f8fd}
+:root.light .nav{background:rgba(205,223,240,.92)}
+:root.light .mail{background:#e9f2fa}
 .edu-head{display:flex; align-items:flex-start; justify-content:space-between; gap:16px}
 .edu-head h3{margin:0; flex:1 1 auto; min-width:0; line-height:1.25}
 .edu-logo{width:72px; height:72px; flex:0 0 auto; object-fit:contain; border-radius:50%}
