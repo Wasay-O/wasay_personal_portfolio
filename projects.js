@@ -125,7 +125,7 @@ export const projects = [
     contribution: "An AI-assisted personal practice project using synthetic data. It contains no employer code or data.",
     concepts: ["Sigma Rules", "Sysmon Process Creation", "Windows Security Events", "False Positives", "Regression Testing"],
     flow: { nodes: ["Synthetic\nWindows Events", "Sigma\nRules", "Expected vs.\nActual Matches", "CI\nChecks"] },
-    repo: "https://github.com/wasay-bit/detection-engineering-lab",
+    repo: "https://github.com/Wasay-O/detection-engineering-lab",
     points: ["Three Windows endpoint detections tested against 30 synthetic events, including benign look-alikes."],
   },
   {
@@ -142,8 +142,8 @@ export const projects = [
       "Characters are chosen with the browser's cryptographic random source using unbiased selection, every selected character type is guaranteed to appear, and the displayed min-entropy accounts for the required character mix.",
     contribution: "Built for this portfolio with AI-assisted development, from requirements I defined. Passwords are never logged, sent, or stored.",
     concepts: ["Cryptographic Randomness", "Rejection Sampling", "Min-Entropy", "Character Sets"],
-    repo: "https://github.com/wasay-bit/password-generator",
-    demo: "https://wasay-bit.github.io/password-generator/",
+    repo: "https://github.com/Wasay-O/password-generator",
+    demo: "https://wasay-o.github.io/password-generator/",
     points: ["Browser password generator using Web Crypto with unbiased selection and a min-entropy estimate."],
   },
   {
@@ -235,7 +235,7 @@ export const projects = [
     contribution: "An AI-assisted personal practice project built with human review and simulated data. It does not connect to real access systems.",
     concepts: ["Least-Privilege Checks", "Explainable Risk Scoring", "Two-Reviewer Approval", "Audit History", "Access Expiry"],
     more: [{ heading: "How It Was Tested", text: "The repository includes 18 labelled cases and a backtest against 60 synthetic requests. These check the policy’s behavior, not how well it would perform on real access data." }],
-    repo: "https://github.com/wasay-bit/access-risk-analyzer-v2",
+    repo: "https://github.com/Wasay-O/access-risk-analyzer-v2",
     points: ["Explainable access risk scoring and approval controls, tested against labelled cases and synthetic review history."],
   },
   {
@@ -252,7 +252,7 @@ export const projects = [
     contribution: "An AI-written practice project with a demo and regression tests that use synthetic credentials.",
     concepts: ["Pattern Matching", "Git History", "Redacted Reporting"],
     more: [{ heading: "Limitations", text: "The scanner can miss unfamiliar secret formats. It does not verify or revoke credentials and is not a replacement for maintained secret-scanning tools." }],
-    repo: "https://github.com/wasay-bit/secret-scanner",
+    repo: "https://github.com/Wasay-O/secret-scanner",
     points: ["Scans current files and Git history; reports locations without exposing credential values."],
   },
   {
@@ -269,7 +269,7 @@ export const projects = [
     contribution: "An AI-written educational project using fictional identities and credentials.",
     concepts: ["Password Salting", "Password Reuse", "Slow Password Hashing"],
     more: [{ heading: "Limitations", text: "The lab deliberately uses SHA-256 for a quick demonstration. Real systems should use a dedicated password hashing function such as Argon2id. A miss in this small lab is not proof of password strength." }],
-    repo: "https://github.com/wasay-bit/password-hash-audit-lab",
+    repo: "https://github.com/Wasay-O/password-hash-audit-lab",
     points: ["Compares salted and unsalted password storage on a bundled fictional dataset."],
   },
 ];

@@ -195,13 +195,15 @@ export default {
       h("meta", { name: "viewport", content: "width=device-width, initial-scale=1" }),
       h("meta", { name: "theme-color", content: "#070b13" }),
       h("meta", { name: "description", content: meta.description }),
-      // Link previews (LinkedIn, Slack, etc.). og:image is added once the site has a public address.
+      // Link previews (LinkedIn, Slack, etc.). The image is the one in assets/, at the site's public address.
       h("meta", { property: "og:type", content: "website" }),
       h("meta", { property: "og:title", content: meta.title }),
       h("meta", { property: "og:description", content: meta.description }),
+      h("meta", { property: "og:image", content: "https://wasay-o.github.io/wasay_personal_portfolio/assets/social-preview.png" }),
       h("meta", { name: "twitter:card", content: "summary_large_image" }),
       h("meta", { name: "twitter:title", content: meta.title }),
       h("meta", { name: "twitter:description", content: meta.description }),
+      h("meta", { name: "twitter:image", content: "https://wasay-o.github.io/wasay_personal_portfolio/assets/social-preview.png" }),
       // Favicon: a small orange "W" on the dark background, drawn inline so it needs no file.
       h("link", { rel: "icon", type: "image/svg+xml", href: "data:image/svg+xml," + encodeURIComponent(FAVICON_SVG) }),
       h("style", {}, css + css2),

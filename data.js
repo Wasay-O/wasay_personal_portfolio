@@ -31,7 +31,7 @@ export const profile = {
   ],
   email: "wasayusa@gmail.com",
   linkedin: { label: "linkedin.com/in/wasay-omair", url: "https://www.linkedin.com/in/wasay-omair" },
-  github: { label: "github.com/wasay-bit", url: "https://github.com/wasay-bit" },
+  github: { label: "github.com/Wasay-O", url: "https://github.com/Wasay-O" },
   current: { role: "EIAM Intern", org: "Cloudflare", logo: "cloudflare", active: false },
   badgeRole: "Cybersecurity Professional",
   badgeStatus: "",
