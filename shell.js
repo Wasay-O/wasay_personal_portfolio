@@ -86,7 +86,7 @@ export function mountShell(data, projects, actions) {
           h("pre", { "aria-hidden": "true" }, " __      __ ___\n \\ \\    / // _ \\\n  \\ \\/\\/ /| (_) |\n   \\_/\\_/  \\___/"),
           rows([
             ["Name", `${profile.first} ${profile.last}`],
-            ["Role", `${profile.current.role} @ ${profile.current.org}`],
+            ["Role", `Former ${profile.current.role} @ ${profile.current.org}`],
             ["Education", `${education.school}, ${education.when}`],
             ["Focus", "Security Engineering · IAM · Automation"],
             ["Policy", "Least Privilege: Enforced"],

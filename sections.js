@@ -33,7 +33,7 @@ export function aboutSection(counters) {
   const statCards = stats.map((stat) => {
     const number = h("b", {}, stat.value + stat.suffix);
     counters.set(number, stat);
-    return h("div", { class: "card stat reveal" }, number, h("span", {}, stat.label), h("p", { class: "muted" }, stat.detail), h("small", {}, stat.source));
+    return h("div", { class: "card stat reveal" }, number, h("span", {}, stat.label), h("p", { class: "muted" }, stat.detail), h("small", {}, emphasise(stat.source, [["Austin Industries", "hl-red"]])));
   });
   return section(
     "about",
@@ -44,7 +44,7 @@ export function aboutSection(counters) {
       h(
         "div",
         { class: "reveal" },
-        profile.bio.map((p) => h("p", {}, emphasise(p, [["Enterprise Identity & Access Management intern", "hl-title"], ["Cloudflare", "hl-cf"]]))),
+        profile.bio.map((p) => h("p", {}, emphasise(p, [["Enterprise Identity & Access Management intern", "hl-title"], ["Cloudflare", "hl-cf"], ["Austin Industries", "hl-red"]]))),
         h("div", { class: "where" }, icon("pin"), profile.location),
       ),
       h(

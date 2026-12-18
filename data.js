@@ -27,14 +27,14 @@ export const profile = {
   // Short intro. The terminal's "about" command reads this too.
   bio: [
     "I'm a Computer Information Systems & Technology student at The University of Texas at Dallas, and I build security tools around identity, access, and the cloud.",
-    "As an Enterprise Identity & Access Management intern at Cloudflare, I design identity security automation, define the requirements and workflows, direct AI coding agents on the build, then integrate and test the results. At Austin Industries, I triaged phishing and email security incidents, ran vendor risk assessments, and wrote cybersecurity procedures and playbooks.",
+    "As an Enterprise Identity & Access Management intern at Cloudflare, I designed identity security automation, defined the requirements and workflows, directed AI coding agents on the build, then integrated and tested the results. At Austin Industries, I triaged phishing and email security incidents, ran vendor risk assessments, and wrote cybersecurity procedures and playbooks.",
   ],
   email: "wasayusa@gmail.com",
   linkedin: { label: "linkedin.com/in/wasay-omair", url: "https://www.linkedin.com/in/wasay-omair" },
   github: { label: "github.com/wasay-bit", url: "https://github.com/wasay-bit" },
   current: { role: "EIAM Intern", org: "Cloudflare", logo: "cloudflare", active: false },
-  badgeRole: "EIAM Intern",
-  badgeStatus: "Access Granted",
+  badgeRole: "Former EIAM Intern",
+  badgeStatus: "Internship Completed",
   badgeTags: [
     { text: "Cloudflare", tone: "cf" },
     { text: "UT Dallas '27" },

@@ -78,6 +78,7 @@ button:disabled{opacity:.45; cursor:not-allowed}
 .hl{font-weight:600}
 .hl-title{color:var(--accent)}
 .hl-cf{color:var(--cf)}
+.hl-red{color:var(--red)}
 .cert-name{display:block; font-size:15px; font-weight:600; margin:2px 0 4px}
 .cert-title{font-size:18px; font-weight:700; color:var(--accent); letter-spacing:.04em}
 

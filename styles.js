@@ -91,6 +91,8 @@ h1 .last{background:var(--grad); -webkit-background-clip:text; background-clip:t
 .badge > *{position:relative}
 .live{display:inline-flex; align-items:center; gap:7px; color:var(--accent); font-family:var(--mono); font-size:12px; margin-top:12px}
 .live i{width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 0 rgba(78,240,184,.6); animation:pulse 2s infinite}
+.live.done{color:var(--muted)}
+.live.done i{background:var(--muted); box-shadow:none; animation:none}
 @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(78,240,184,0)}100%{box-shadow:0 0 0 0 rgba(78,240,184,0)}}
 .avatar{display:grid; place-items:center; margin-bottom:18px}
 .photo{position:relative; width:172px; height:172px; border-radius:50%; padding:4px;
